@@ -74,7 +74,7 @@ If the camera mode can't be activated, as follows:
 
 <img src="../.gitbook/assets/image (649).png" alt="" data-size="original">
 
-You can use the [web debug GUI ](https://sensecraft.seeed.cc/ai/#/device/local)to upgrade the camera firmware and upload the Face Detection model.
+You can use the [web debug GUI ](https://sensecraft.seeed.cc/ai/device/local/36)to upgrade the camera firmware and upload the Face Detection model.
 
 <img src="../.gitbook/assets/image (650).png" alt="" data-size="original">
 {% endhint %}
