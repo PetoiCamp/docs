@@ -34,7 +34,7 @@ You may install the [drivers](https://docs.petoi.com/technical-support/useful-to
 
 2. Open the serial monitor.
 
-You can choose the "Serial Monitor" in the _**Tools**_ menu bar or click the ![](<../.gitbook/assets/image (203).png>) button to open the serial monitor window:
+You can choose the "Serial Monitor" in the _**Tools**_ menu bar or click the ![](<../.gitbook/assets/image (289).png>) button to open the serial monitor window:
 
 ![](<../.gitbook/assets/Open serial monitor01.png>) ![](<../.gitbook/assets/Open serial monitor.png>)
 
@@ -44,7 +44,7 @@ In the serial monitor, set "_**No line ending**_" and the baud rate to _**115200
 
 ![](<../.gitbook/assets/monitor (2).png>)
 
-With the USB adapter / Bluetooth module connecting NyBoard and computer, you have the ultimate interface - **Serial Monitor** to communicate with NyBoard and change every byte on it(via sending the serial commands based on the [serial protocol](https://app.gitbook.com/o/-M-\_eWZUjFA4usjshHcZ/s/-MQ6a951Q6Jn1Zzt5Ajr-887967055/\~/changes/DHad2hALnPq88oSLEuF1/serial-protocol)).
+With the USB adapter / Bluetooth module connecting NyBoard and computer, you have the ultimate interface - **Serial Monitor** to communicate with NyBoard and change every byte on it(via sending the serial commands based on the [serial protocol](https://app.gitbook.com/o/-M-_eWZUjFA4usjshHcZ/s/-MQ6a951Q6Jn1Zzt5Ajr-887967055/~/changes/DHad2hALnPq88oSLEuF1/serial-protocol)).
 
 ## BiBoard
 

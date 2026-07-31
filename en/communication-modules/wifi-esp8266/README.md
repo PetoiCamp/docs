@@ -28,19 +28,19 @@ You'll need to download and install the [Arduino IDE](https://www.arduino.cc/en/
 
 ### 2.1 Add ESP8266 source to the board manager
 
-<figure><img src="../../.gitbook/assets/image (1) (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (626).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (1) (2) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (627).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (2) (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (628).png" alt=""><figcaption></figcaption></figure>
 
 URL：[http://arduino.esp8266.com/stable/package\_esp8266com\_index.json](http://arduino.esp8266.com/stable/package_esp8266com_index.json). Paste it into the Additional Boards Manager URLs in the Arduino IDE preferences.
 
 Then open the **Board Manager** and input _ESP8266_ or _8266_ to search for the board support package:
 
-<figure><img src="../../.gitbook/assets/image (3) (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (629).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (4) (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (630).png" alt=""><figcaption></figcaption></figure>
 
 Download the latest version of ESP8266 from ESP8266 Community.
 
@@ -48,7 +48,7 @@ Download the latest version of ESP8266 from ESP8266 Community.
 
 After downloading the board support package, we select Board -> ESP8266 -> Generic ESP8266 Module.
 
-<figure><img src="../../.gitbook/assets/image (5) (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (631).png" alt=""><figcaption></figcaption></figure>
 
 Then we set the parameters：
 
@@ -62,7 +62,7 @@ Then we set the parameters：
 | lwIP variant  | V2 Lower memory                                               |
 | Erase Flash   | Only sketch                                                   |
 
-<figure><img src="../../.gitbook/assets/image (6) (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (632).png" alt=""><figcaption></figcaption></figure>
 
 ### 2.3 Upload the test program
 
@@ -70,9 +70,9 @@ After configuration, we used the Arduino classic "Blink" program to test the ESP
 
 Open the Blink project, configure the development board, plug the WiFi module into the communication module debugging socket of the USB uploader (USB Adapter), then connect the USB uploader to the computer via the USB data cable, and upload the **Blink** sketch to the WiFi module.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (7) (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (633).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (8) (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (634).png" alt=""><figcaption></figcaption></figure>
 
 Compared with the Arduino UNO, the compilation time is slightly longer. After Linking, the uploading progress will be displayed as follows:
 
@@ -144,15 +144,15 @@ There are seven files in the project:
 
 Please open the **ESP8266WiFiController.ino** in the Arduino IDE and install the library **WiFiManager** and **Dictionary** in the Library Manager:
 
-<figure><img src="../../.gitbook/assets/image (544).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (642).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (545).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (643).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (546).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (644).png" alt=""><figcaption></figcaption></figure>
 
 Then, upload the sketch to the ESP8266 WiFi module.
 
-<figure><img src="../../.gitbook/assets/image (547).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (645).png" alt=""><figcaption></figcaption></figure>
 
 ## How to Use
 
@@ -160,15 +160,15 @@ After the sketch is uploaded to the WiFi module, we strongly recommend running i
 
 Open the serial monitor in Arduino IDE as follows. Then, unplug and re-plug the WiFi module into the USB uploader.
 
-<figure><img src="../../.gitbook/assets/image (9) (2).png" alt=""><figcaption><p>Open the serial monitor</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (635).png" alt=""><figcaption><p>Open the serial monitor</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (11) (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (637).png" alt=""><figcaption></figcaption></figure>
 
 Open your smartphone's WiFi scanner and find an unencrypted access point named "Bittle-AP." Connect it.
 
 <figure><img src="../../.gitbook/assets/Mobile.jpg" alt=""><figcaption><p>Mobile Phone</p></figcaption></figure>
 
-![Computer](<../../.gitbook/assets/image (398).png>)
+![Computer](<../../.gitbook/assets/image (484).png>)
 
 {% hint style="info" %}
 If your smartphone automatically optimizes your network connection,  it will cut the connection of "Bittle-AP" because there is no Internet connection. Your smartphone may connect to the WiFi with an Internet connection or even use your cellular data. Please turn off your smartphone's network connection optimization function and force it to connect to the "**Bittle-AP**" hotspot.
@@ -176,19 +176,19 @@ If your smartphone automatically optimizes your network connection,  it will cut
 
 Your smartphone may auto-jump to the "WiFiManager" page when connecting to "**Bittle-AP**."&#x20;
 
-![](<../../.gitbook/assets/image (271).png>)
+![](<../../.gitbook/assets/image (357).png>)
 
 If not, please open your browser and enter **192.168.4.1** to enter the WiFi connection configuration page manually.
 
-![](<../../.gitbook/assets/image (359).png>)
+![](<../../.gitbook/assets/image (445).png>)
 
 On the WiFiManager page, Please click the **Configure WiFi** button. The WiFi module will automatically search for and display all nearby WiFi SSIDs. After you click on your WiFi SSID and enter the password, the WiFi module will connect to this network first.
 
-![](<../../.gitbook/assets/image (130).png>)
+![](<../../.gitbook/assets/image (216).png>)
 
 After successfully connecting to the network, the WiFi module will print out the IP address assigned by DHCP through the serial port on the serial monitor.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (10) (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (636).png" alt=""><figcaption></figcaption></figure>
 
 Now, please unplug the WiFi module from the USB uploader and plug it into the NyBoard as follows：
 

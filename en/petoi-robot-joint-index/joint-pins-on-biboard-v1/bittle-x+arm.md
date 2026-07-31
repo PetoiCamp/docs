@@ -1,6 +1,6 @@
 # Bittle X+Arm
 
-<figure><img src="../../.gitbook/assets/image (580).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (678).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="danger" %}
 A servo plug has three wires. Plug it in the right direction or you may burn the chip. The color of wires may vary for different models. However, the darkest-colored (Black or Brown) wire (GND for ground) is always the GND wire as a convention. The GND wire should be plugged closest to the board.&#x20;

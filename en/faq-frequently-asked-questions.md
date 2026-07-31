@@ -29,13 +29,13 @@ Please refer to the [**Buzzer beep meaning**](https://bittle.petoi.com/2-open-th
 
 Try turning off the Gyro in the [mobile app](https://docs.petoi.com/mobile-app/app-guide),  as shown in the following picture:
 
-<figure><img src=".gitbook/assets/image (316).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (402).png" alt=""><figcaption></figcaption></figure>
 
 ### When using the mobile app, Bittle cannot turn back up now.
 
 Try turning on the Gyro in the [mobile app](https://docs.petoi.com/mobile-app/app-guide),  as shown in the following picture:
 
-<figure><img src=".gitbook/assets/image (151).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (237).png" alt=""><figcaption></figcaption></figure>
 
 ### Bittle doesn't walk very stably.
 
@@ -53,7 +53,7 @@ The error that occurs when uploading the sketch is shown below:
 
 ![](.gitbook/assets/upload_failed.png)
 
-<figure><img src=".gitbook/assets/image (407).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (493).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 \[1]. Do the simple checks as follows:
@@ -142,19 +142,19 @@ BTW, you can also upload the firmware via the Petoi Desktop App:&#x20;
 
 Try to set "Bluetooth devices discovery" to "Advanced" as follows:
 
-<figure><img src=".gitbook/assets/image (462).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (548).png" alt=""><figcaption></figcaption></figure>
 
 ### How to install the CP210x driver on Windows
 
 In the **Device Manager**, if you open the Other devices list, you may see a CP210X device with a triangle exclamation sign. Right-click it to find the "update driver" option, then select the enclosing folder of your [downloaded driver to install](https://docs.petoi.com/technical-support/useful-tools#biboard-driver-to-access-the-serial-port).
 
-<figure><img src=".gitbook/assets/image (120).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (206).png" alt=""><figcaption></figcaption></figure>
 
 ### When use mobile App connects to the robot, it indicates "The device doesn't seem to be a Petoi robot."
 
 When connecting, the app will send handshake signals to the robot, and the robot should be running the firmware in standard mode to respond correctly. If the app returns a "not Petoi robot" error, it's probably due to a firmware issue. Please follow this debugging process:
 
-<figure><img src=".gitbook/assets/image (488).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (574).png" alt=""><figcaption></figcaption></figure>
 
 \[1]. Please check the version of the app as follows:
 
@@ -164,7 +164,7 @@ When connecting, the app will send handshake signals to the robot, and the robot
 
 * App Store
 
-<figure><img src=".gitbook/assets/image (469).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (555).png" alt=""><figcaption></figcaption></figure>
 
 * Google Play
 
@@ -235,7 +235,7 @@ Read more at [https://docs.petoi.com/api/raspberry-pi-serial-port-as-an-interfac
 
 In some cases, the motor's output gear may disengage with the following gear. It will result in an abnormal buzzing sound inside the servo. You can take off the bottom of the servo and push the motor inward very hard until you hear a clicking sound.&#x20;
 
-<figure><img src=".gitbook/assets/image (127).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (213).png" alt=""><figcaption></figcaption></figure>
 
 ### The camera module can't work after being connected to the BiBoard extension hat.
 
@@ -268,4 +268,4 @@ You can use [Petoi Coding blocks](https://docs.petoi.com/graphical-programming-i
 
 There's nothing else to purchase.
 
-<figure><img src=".gitbook/assets/image (269).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (355).png" alt=""><figcaption></figcaption></figure>

@@ -4,7 +4,7 @@
 
 Petoi Intelligent Vision Sensor can recognize many objects with a deep-learning algorithm. For example, it can detect color blocks, balls, the human body, and cards. Its detection result can be transmitted through the UART or I2C interface. MU is compact, has low power consumption, processes all algorithms locally, and can be widely used in intelligent toys, AI+STEAM lessons, creators, and other products or fields.
 
-<figure><img src="../.gitbook/assets/image (184).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (270).png" alt=""><figcaption></figcaption></figure>
 
 ## NyBoard
 
@@ -27,7 +27,7 @@ There are two methods to upload the camera mode firmware :
     Please select the correct _**Product**_ type, _**Board version**_, and _**Serial port**_ according to your actual use. The mode should be **Camera**, so press the **Upgrade the Firmware** button. \
     For example, Bittle, NyBoard\_V1\_2, COM5 as follows:<br>
 
-    <figure><img src="../.gitbook/assets/image (491).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (577).png" alt=""><figcaption></figcaption></figure>
 
 #### Arduino IDE
 
@@ -43,7 +43,7 @@ There are two methods to upload the camera mode firmware :
 
 Use the latest OpenCat code to finish the setup. For example,  to modify the code for _**Bittle**_ as shown below:
 
-![](<../.gitbook/assets/image (276).png>)
+![](<../.gitbook/assets/image (362).png>)
 
 If you have already uploaded the latest OpenCat code to make Bittle  walk, you only need to uncomment **`#define CAMERA`** At the beginning of OpenCat.ino, then upload the code.&#x20;
 
@@ -65,7 +65,7 @@ The demo video is as follows:
 
 &#x20;Switch the dial (left: **down** and **up**; right: **down** and **down**) on the MU Vision Sensor and connect to the mainboard with wire
 
-<figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
 
 #### BiBoard V0
 
@@ -73,12 +73,12 @@ The demo video is as follows:
 
 #### BiBoard V1
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 If you use the version of Petoi Desktop App <= **V1.2.5**,  you need to connect the camera module to the following Grove socket:
 
-<img src="../.gitbook/assets/image (591).png" alt="" data-size="original">
+<img src="../.gitbook/assets/image (689).png" alt="" data-size="original">
 {% endhint %}
 
 Fix the end connected to the camera to the robot's head (included in Bittle's / Bittle X's mouth).
@@ -98,7 +98,7 @@ Please select the correct _**Product**_ type, _**Board version**_, and _**Serial
 
 For example, Bittle, BiBoard\_V0\_2, COM5 as follows:
 
-<figure><img src="../.gitbook/assets/image (513).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (599).png" alt=""><figcaption></figcaption></figure>
 
 #### Arduino IDE
 
@@ -112,7 +112,7 @@ For example, Bittle, BiBoard\_V0\_2, COM5 as follows:
 
 Use the latest OpenCatESP32 source code to finish the setup. For example,  to modify the code for _**Bittle**_ as shown below:<br>
 
-<figure><img src="../.gitbook/assets/image (514).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (600).png" alt=""><figcaption></figcaption></figure>
 
 After uploading, there are two methods to _**activate/deactivate**_ the camera mode:
 

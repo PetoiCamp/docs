@@ -2,9 +2,9 @@
 
 When you use a [USB uploader](https://docs.petoi.com/communication-modules/usb-downloader-ch340c) to upload the firmware for the **NyBoard**,  if there is **no** serial port in the port list of Device Manager.&#x20;
 
-<div align="left"><figure><img src="../.gitbook/assets/image (115).png" alt="" width="375"><figcaption><p>Nybble</p></figcaption></figure> <figure><img src="../.gitbook/assets/Plug_in_usb_uploader.jpeg" alt="" width="375"><figcaption><p>Bittle</p></figcaption></figure></div>
+<div align="left"><figure><img src="../.gitbook/assets/image (201).png" alt="" width="375"><figcaption><p>Nybble</p></figcaption></figure> <figure><img src="../.gitbook/assets/Plug_in_usb_uploader.jpeg" alt="" width="375"><figcaption><p>Bittle</p></figcaption></figure></div>
 
-<figure><img src="../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (199).png" alt=""><figcaption></figcaption></figure>
 
 Please download and install the USB driver:
 

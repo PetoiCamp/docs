@@ -40,10 +40,10 @@ If you are unsure whether you've received the correct Bittle package, please ref
 
 You can use the find (Cmd+K/Ctrl+K) feature on this site to ask any questions with a ChatGPT-like service.
 
-<figure><img src=".gitbook/assets/image (431).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (517).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Note that this privacy notice refuses to disappear!
 
-<img src=".gitbook/assets/image (52) (1).png" alt="" data-size="original">
+<img src=".gitbook/assets/image (138).png" alt="" data-size="original">
 {% endhint %}

@@ -4,11 +4,11 @@ NyBoard is equivalent to a generic Arduino Uno board with rich peripherals. Besi
 
 Setting up the coding environment is as easy as the following steps.&#x20;
 
-<figure><img src="../.gitbook/assets/image (248).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (334).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (309).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (395).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (310).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (396).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (337).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (423).png" alt=""><figcaption></figcaption></figure>
 

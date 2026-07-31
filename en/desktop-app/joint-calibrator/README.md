@@ -35,10 +35,10 @@ You must connect the battery to the mainboard and long-press the battery button 
 
 *   It will enter the calibration state automatically when you click the **Joint Calibrator** button.<br>
 
-    <figure><img src="../../.gitbook/assets/image (367).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (453).png" alt=""><figcaption></figcaption></figure>
 * Click the **Calibrate** button in the calibrator interface. Take Bittle for example:
 
-<figure><img src="../../.gitbook/assets/image (589).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (687).png" alt=""><figcaption></figcaption></figure>
 
 ### 2. The rationale for calibration
 
@@ -107,7 +107,7 @@ After calibration, remember to click the "**Save**" button to save the calibrati
 {% hint style="info" %}
 When you close this window, there is a message box shown below:
 
-![](<../../.gitbook/assets/image (160).png>)
+![](<../../.gitbook/assets/image (246).png>)
 
 If you want to save the calibration data, please click the "**Yes**" button; otherwise, click the "**No**" button. Click the "**Cancel**" button to cancel or quit.
 {% endhint %}

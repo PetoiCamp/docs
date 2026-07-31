@@ -28,9 +28,9 @@ Open **Preferences** in Arduino, add the ESP32 development board URL:
 
 `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`
 
-<figure><img src="../.gitbook/assets/image (137).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (223).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (599).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (697).png" alt=""><figcaption></figcaption></figure>
 
 Click **OK** button to save it.
 
@@ -40,9 +40,9 @@ Open **Boards Manager...** and wait for updates from external board support link
 Please install version **2.0.12**. Installing version 2.0.13 and above may cause the mainboard to fail to start up.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (598).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (696).png" alt=""><figcaption></figcaption></figure>
 
 After showing **INSTALLED**, the BiBoard board support package is finished.
 
@@ -71,7 +71,7 @@ Please review the option list to configure the board's (ESP32 Dev Module)  uploa
 
 There is a setting for the **Flash Size** and **Partition Scheme** among the options. For more information, refer to the next section.&#x20;
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
 
 ### 2.4 Choose hardware partition
 
@@ -83,7 +83,7 @@ The **BiBoard V1** uses an ESP32 with a **4M** flash.
 
 You can use the **Minimal SPIFFS (1.9MB APP with OTA/190KB SPIFFS)**.&#x20;
 
-<figure><img src="../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
 
 #### 16 MB partition
 
@@ -123,22 +123,22 @@ No matter where you save the folder, the file structure should be:
 
 *   Install **ArduinoJson** in the Library Manager.
 
-    <figure><img src="../.gitbook/assets/image (559).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (657).png" alt=""><figcaption></figcaption></figure>
 
     <br>
 
-    <figure><img src="../.gitbook/assets/image (560).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (658).png" alt=""><figcaption></figcaption></figure>
 
 
 *   Install **WebSockets** in the Library Manager.
 
-    <figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
 ### 2.6 [Connect to BiBoard](../upload-firmware/#biboard) via USB type-C data cable
 
 Set the serial port in the Arduino IDE:
 
-<figure><img src="../.gitbook/assets/image (461).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (547).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 If you cannot find the serial port after connecting to your computer:
@@ -183,7 +183,7 @@ Otherwise, please comment out this line code.
 
 After the modification is completed, you can click the **Upload** button (as below) to upload the sketch **OpenCatEsp32.ino**, and the changes in the code file will be automatically saved.
 
-<figure><img src="../.gitbook/assets/image (515).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (601).png" alt=""><figcaption></figcaption></figure>
 
 ### 2.8 Program Initialization
 
@@ -191,9 +191,9 @@ If the **version date** of the currently uploaded sketch is **newer** than the v
 
 {% hint style="warning" %}
 Please open the serial monitor and set the configuration parameters of the serial port monitor to **115200** baud rate and **No line ending**.\
-![](<../.gitbook/assets/image (563).png>)<br>
+![](<../.gitbook/assets/image (661).png>)<br>
 
-<img src="../.gitbook/assets/image (561).png" alt="" data-size="original">
+<img src="../.gitbook/assets/image (659).png" alt="" data-size="original">
 {% endhint %}
 
 
@@ -201,7 +201,7 @@ Please open the serial monitor and set the configuration parameters of the seria
 * You can check the version date of the currently uploaded sketch in the source code file (OpenCatEsp32/src/OpenCat.h):\
   `#define DATE "250218"  // YYMMDD`
 * You can send the serial command "**?**" in the serial monitor to check the version date of the mainboard firmware:\
-  ![](<../.gitbook/assets/image (562).png>)
+  ![](<../.gitbook/assets/image (660).png>)
 
 When the mainboard is powered on, open the serial monitor and you will see the startup information:
 

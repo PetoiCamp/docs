@@ -2,7 +2,7 @@
 
 ## Installation
 
-<figure><img src="../../.gitbook/assets/image (629).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (728).png" alt=""><figcaption></figcaption></figure>
 
 Here is the installation video:
 
@@ -10,7 +10,7 @@ Here is the installation video:
 
 ## **Touch Area Layout**
 
-<figure><img src="../../.gitbook/assets/image (630).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (729).png" alt=""><figcaption></figcaption></figure>
 
 Once the back touch mode is enabled, you can touch the sensitive area on Bittle's back (as marked by the <mark style="color:red;">red dashed box</mark> in the figure below), and Bittle will perform a corresponding feedback action.
 

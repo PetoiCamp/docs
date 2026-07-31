@@ -14,7 +14,7 @@ We recommend that you quickly browse the page's general content first. Then, bas
 
 You can refer to the sub-page of **Calibrator** in the **MOBILE APP**:
 
-![](<../../.gitbook/assets/image (615).png>)<br>
+![](<../../.gitbook/assets/image (714).png>)<br>
 
 ## Enter the calibration state
 
@@ -24,10 +24,10 @@ Use **Bittle** for example:
 
 *   Click the **Start Calibration** button.<br>
 
-    <figure><img src="../../.gitbook/assets/image (241).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (327).png" alt=""><figcaption></figcaption></figure>
 *   Click the **Calibration** button in the calibration interface.<br>
 
-    <figure><img src="../../.gitbook/assets/image (314).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (400).png" alt=""><figcaption></figcaption></figure>
 
 For the construction kit, you can install the body parts to the robot torso according to the instructions in the following sub-pages based on the products you choose.
 

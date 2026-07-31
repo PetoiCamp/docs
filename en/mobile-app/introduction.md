@@ -31,7 +31,7 @@ If the Bluetooth dongle (which is plugged in NyBoard) blinks while the connectio
 [v1.4.0-37-1-app-release-20251006.apk](https://github.com/PetoiCamp/MobileApp/releases/download/1.4.0/v1.4.0-37-1-app-release-20251006.apk)
 {% endhint %}
 
-![](<../.gitbook/assets/image (243).png>)
+![](<../.gitbook/assets/image (329).png>)
 
 ## Connect to your robot
 

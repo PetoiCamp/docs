@@ -6,9 +6,9 @@ When you use a USB type-C data cable to upload the firmware for the **BiBoard V0
 Note: The connection for uploading firmware is to be made directly to the **BiBoard V0** and NOT to the outside charging port on the battery.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/image (116).png" alt=""><figcaption><p>Bittle X</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (202).png" alt=""><figcaption><p>Bittle X</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (114).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>
 
 Please download and install the USB driver:
 

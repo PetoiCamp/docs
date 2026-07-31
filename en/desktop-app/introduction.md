@@ -2,7 +2,7 @@
 
 Petoi Desktop App provides a neat graphical user interface to configure the firmware, calibrate the robot, and design customized motions for your robot. The major function modules are the [Firmware Uploader](https://docs.petoi.com/desktop-app/firmware-uploader), [Joint Calibrator](https://docs.petoi.com/desktop-app/calibrator), and [Skill Composer](https://docs.petoi.com/desktop-app/skill-composer).
 
-<figure><img src="../.gitbook/assets/image (378).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
 
 ## Download & Installation
 

@@ -6,7 +6,7 @@ The subpages mention the joint calibration interface for Bittle / Bittle X in th
 
 After entering the calibration state, with all servos rotated to their zero angles, attach the head, and legs prepared in the previous section to the body. They are generally perpendicular to their linked body frames. The calibration pose is shown below:
 
-<figure><img src="../../../.gitbook/assets/image (590).png" alt=""><figcaption><p>Bittle's Calibration State</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (688).png" alt=""><figcaption><p>Bittle's Calibration State</p></figcaption></figure>
 
 
 

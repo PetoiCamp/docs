@@ -12,7 +12,7 @@ When the robot arm is in motion, please do not put your hands between the robot 
 
 You must use the neck part with a J-hook (as pictured below) to use this robot arm.
 
-<figure><img src="../../.gitbook/assets/image (594).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (692).png" alt=""><figcaption></figcaption></figure>
 
 This robot arm is already fully assembled. You need to install the servo with the neck structure in the servo slot with two M2\*5 self-tapping screws.
 
@@ -22,9 +22,9 @@ This robot arm is already fully assembled. You need to install the servo with th
 
 In the [**Petoi Desktop App**](https://docs.petoi.com/desktop-app/introduction), choose the model **Bittle X+Arm**, then click the **Firmware Uploader** button to upload the firmware for the robot with an arm.
 
-<div align="left"><figure><img src="../../.gitbook/assets/image (5) (1).png" alt=""><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/BittleX+Arm_FU01.jpeg" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/image (74).png" alt=""><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/BittleX+Arm_FU01.jpeg" alt=""><figcaption></figcaption></figure></div>
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (75).png" alt=""><figcaption></figcaption></figure>
 
 ## Joint Calibration
 
@@ -45,16 +45,16 @@ After the robot is powered on, there are two methods to enter the calibration st
 *   It will enter the calibration state automatically when you click the **Joint Calibrator** button.\
     <br>
 
-    <figure><img src="../../.gitbook/assets/image (2) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (76).png" alt=""><figcaption></figcaption></figure>
 * Click the **Calibrate** button in the calibrator interface.
 
 **BiBoard\_V1\_\***
 
-<figure><img src="../../.gitbook/assets/image (3) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (77).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 BiBoard\_V0\_\*\
-![](<../../.gitbook/assets/image (4) (1) (1).png>)
+![](<../../.gitbook/assets/image (78).png>)
 {% endhint %}
 
 {% hint style="info" %}
@@ -124,7 +124,7 @@ You can use the **Perform robot arm skill** block in the [**Petoi Coding Blocks*
 
 For example:
 
-<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (619).png" alt=""><figcaption></figcaption></figure>
 
 ### Serial command
 
@@ -172,13 +172,13 @@ When using serial port commands that do not end with a directional character ("F
 
 You can use the [Skill Composer](https://docs.petoi.com/desktop-app/skill-composer) in the Petoi Desktop App to create new skills for the robot arm and [export](https://docs.petoi.com/desktop-app/skill-composer#export-the-skill) them to the mobile app, the [Mind+ program](https://docs.petoi.com/block-based-programming/petoi-coding-blocks#perform-the-skill-in-the-file),  or the [source code](https://docs.petoi.com/applications/skill-creation).
 
-<figure><img src="../../.gitbook/assets/image (530).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (616).png" alt=""><figcaption></figcaption></figure>
 
 ### Extensional application
 
 This robot arm can be used in combination with other sensors. The installation method is shown in the figure below. e.g., adding the [Grove Vision AI V2](https://docs.petoi.com/extensible-modules/advanced-development-and-application-of-ai-vision-modules) module:
 
-<figure><img src="../../.gitbook/assets/image (531).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (617).png" alt=""><figcaption></figcaption></figure>
 
 The source code also needs to be modified. The sample demo code is being written, so stay tuned.
 

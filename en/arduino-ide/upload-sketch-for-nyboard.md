@@ -2,7 +2,7 @@
 
 ## Setup Process
 
-OpenCat software works on both Nybble and Bittle, controlled by NyBoard based on ATmega328P. More detailed documentation can be found at the [_NyBoard V1\_0_](../nyboard/nyboard-v1\_0.md) _or_ [_NyBoard V1\_1_](../nyboard/nyboard-v1\_1-and-nyboard-v1\_2.md).
+OpenCat software works on both Nybble and Bittle, controlled by NyBoard based on ATmega328P. More detailed documentation can be found at the [_NyBoard V1\_0_](../nyboard/nyboard-v1_0.md) _or_ [_NyBoard V1\_1_](../nyboard/nyboard-v1_1-and-nyboard-v1_2.md).
 
 {% hint style="info" %}
 Note: the version number is here
@@ -18,7 +18,7 @@ The I2C switch changes the master of I2C devices (gyro/accelerometer, servo driv
 
 
 
-![](<../.gitbook/assets/image (144).png>)
+![](<../.gitbook/assets/image (230).png>)
 
 {% hint style="warning" %}
 Notes：
@@ -102,7 +102,7 @@ Arduino requires the .ino file to be put in a folder with the same name. You mus
 
 No matter where you save the folder, the file structure should be:
 
-![](<../.gitbook/assets/image (288).png>)&#x20;
+![](<../.gitbook/assets/image (374).png>)&#x20;
 {% endhint %}
 
 * There are several **testX.ino** codes in **ModuleTests** folder. You can upload them to test certain modules separately. Open any **testX.ino** sketch with prefix “test”. (I recommend using **testBuzzer.ino** as your first test sketch)
@@ -167,7 +167,7 @@ You can find the button either under **Tools**, or at the top-right corner of th
 
 Set the serial monitor as **No line ending** and **115200** baud rate.
 
-<figure><img src="../.gitbook/assets/image (361).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (447).png" alt=""><figcaption></figcaption></figure>
 
 #### 7.  Reset joint offsets
 
@@ -200,7 +200,7 @@ Put the robot flat on the table and don't touch it. The robot will long beep six
 When the serial monitor prints "Ready!", you can close the serial monitor to do the next step.
 
 {% hint style="info" %}
-![](<../.gitbook/assets/image (315).png>)
+![](<../.gitbook/assets/image (401).png>)
 
 If you don't want to calibrate PCA9685(the servo driver), [Step 9 ](upload-sketch-for-nyboard.md#9.-calibrate-the-servo-controller-chip-pca9685)can **be skipped**. The do [Step 10](upload-sketch-for-nyboard.md#10.-upload-the-major-functionalities-sketch) Upload the major functionalities sketch, and [calibrate the joint servos](https://docs.petoi.com/arduino-ide/calibrate-the-joints-with-arduino-ide) if you have never calibrated the joints.
 {% endhint %}

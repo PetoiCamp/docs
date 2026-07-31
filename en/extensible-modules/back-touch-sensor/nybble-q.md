@@ -2,7 +2,7 @@
 
 ## Installation
 
-<figure><img src="../../.gitbook/assets/image (628).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (727).png" alt=""><figcaption></figcaption></figure>
 
 Here is the installation video:
 

@@ -50,35 +50,35 @@ If the light ends up <mark style="color:red;">red</mark>, it means the resetting
 
 1.  &#x20;Open the sketch **ArduinoISP.ino**.<br>
 
-    <figure><img src="../.gitbook/assets/image (169).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (255).png" alt=""><figcaption></figcaption></figure>
 2.  &#x20;Select the items in the menu bar **Tools > Board** (Arduino UNO) and **Port** that connect to the UNO board.<br>
 
-    <figure><img src="../.gitbook/assets/image (199).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (285).png" alt=""><figcaption></figcaption></figure>
 
 
 
-    <figure><img src="../.gitbook/assets/image (173).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (259).png" alt=""><figcaption></figcaption></figure>
 
 
 
-    <figure><img src="../.gitbook/assets/image (176).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (262).png" alt=""><figcaption></figcaption></figure>
 3.  &#x20;Upload the sketch **ArduinoISP.ino** to the **UNO** board.<br>
 
-    <figure><img src="../.gitbook/assets/image (178).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (264).png" alt=""><figcaption></figcaption></figure>
 4.  &#x20;Wire the UNO board with NyBoard.<br>
 
     <figure><img src="../.gitbook/assets/ConnectWire03.png" alt=""><figcaption></figcaption></figure>
 5.  &#x20;Select the **Arduino as ISP** in the menu bar **Tools>Programmer**.<br>
 
-    <figure><img src="../.gitbook/assets/image (388).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (474).png" alt=""><figcaption></figcaption></figure>
 6.  &#x20;Click the menu **Burn Bootloader**.<br>
 
-    <figure><img src="../.gitbook/assets/image (245).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (331).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 At Step 6, you'd better push the jumpers with your fingers to ensure good contact.
 
-![](<../.gitbook/assets/image (389).png>)
+![](<../.gitbook/assets/image (475).png>)
 {% endhint %}
 
 {% embed url="https://youtu.be/gXjgVTsqSlM" %}
@@ -86,15 +86,15 @@ At Step 6, you'd better push the jumpers with your fingers to ensure good contac
 {% hint style="info" %}
 Since the NyBoard uses the same chip as a regular Arduino Uno, if you have two Nyboards, you can use one as a **programmer**(upload the sketch **ArduinoISP.ino**) to burn the bootloader to another one as the **target**. The steps are similar to the above, but you need to assign the **RESET** pin to 6 in the **ArduinoISP.ino** as follows:
 
-![](<../.gitbook/assets/image (292).png>)\
+![](<../.gitbook/assets/image (378).png>)\
 The jumper connection is as follows:\
-![](<../.gitbook/assets/image (189).png>)
+![](<../.gitbook/assets/image (275).png>)
 {% endhint %}
 
 ## Use USBtinyISP or USBasp
 
 * USBtinyISP\
-  ![](<../.gitbook/assets/image (152).png>)    ![](<../.gitbook/assets/image (134).png>)
+  ![](<../.gitbook/assets/image (238).png>)    ![](<../.gitbook/assets/image (220).png>)
 
 Connect the USBtinyISP programmer and NyBoard.  The pins connection map is as follows:
 
@@ -106,7 +106,7 @@ R --> Reset           G --> GND
 
 Connect the USBtinyISP programmer to the computer with a USB port. After installing the driver as follows:
 
-<figure><img src="../.gitbook/assets/image (161).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (247).png" alt=""><figcaption></figcaption></figure>
 
 The driver is as follows:
 
@@ -114,18 +114,18 @@ The driver is as follows:
 
 With NyBoard V1\_\*, you can simply choose **Arduino Uno** under the **Tool** menu of Arduino IDE, then burn the bootloader as follows:
 
-<figure><img src="../.gitbook/assets/image (396).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (482).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 While Burning the bootloader, you'd better push the UsbtinyISP with your fingers to ensure good contact.
 
-![](<../.gitbook/assets/image (165).png>)
+![](<../.gitbook/assets/image (251).png>)
 {% endhint %}
 
 {% embed url="https://youtu.be/NrZt8MZRhMc" %}
 
 * USBasp\
-  ![](<../.gitbook/assets/image (218).png>)    ![](https://ci5.googleusercontent.com/proxy/JDotWsy3hqC5zFUgWHgEh_QkMlCo2TmRtADW7Eh7WLIRFkQh-DrosRejloNvdrr7_AeIn86uQkZXJHhEp4d0kc0HJtkS-7LIq8Of-bd1uhAr6vdWmKUuXNmJTnik3h6WZp_ce3Aj5tjsH3DRRTzIKsg3lt_vLUBRZ-WBI9YlrpqAbfYUIbBPVp4Wo7GIZ2dvc-47qvoPqm84eyoqyT5Jia1JMgo_M1CyubNaM_owb67L07RpJcoNIARFLGC0W1kS6INgWCieLpt7oKdISR0NaQ=s0-d-e1-ft#https://static.wixstatic.com/media/4a8c7f_b354037432ea4fe38fca66734cf29fa9~mv2.png/v1/fill/w_820,h_303,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/4a8c7f_b354037432ea4fe38fca66734cf29fa9~mv2.png)<br>
+  ![](<../.gitbook/assets/image (304).png>)    ![](https://ci5.googleusercontent.com/proxy/JDotWsy3hqC5zFUgWHgEh_QkMlCo2TmRtADW7Eh7WLIRFkQh-DrosRejloNvdrr7_AeIn86uQkZXJHhEp4d0kc0HJtkS-7LIq8Of-bd1uhAr6vdWmKUuXNmJTnik3h6WZp_ce3Aj5tjsH3DRRTzIKsg3lt_vLUBRZ-WBI9YlrpqAbfYUIbBPVp4Wo7GIZ2dvc-47qvoPqm84eyoqyT5Jia1JMgo_M1CyubNaM_owb67L07RpJcoNIARFLGC0W1kS6INgWCieLpt7oKdISR0NaQ=s0-d-e1-ft#https://static.wixstatic.com/media/4a8c7f_b354037432ea4fe38fca66734cf29fa9~mv2.png/v1/fill/w_820,h_303,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/4a8c7f_b354037432ea4fe38fca66734cf29fa9~mv2.png)<br>
 
 Connect the USBasp programmer and NyBoard. The pins connection map is as follows:
 

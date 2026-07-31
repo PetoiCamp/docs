@@ -14,9 +14,9 @@ GPIO 15 (RXD) --> TX2
 
 Dial the switch on the BiBoard extension hat to the UART2 side.
 
-<figure><img src="../../.gitbook/assets/image (604).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (702).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (603).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (701).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
 To ensure a good connection, you may need to solder the wires.

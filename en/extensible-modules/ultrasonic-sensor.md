@@ -45,7 +45,7 @@ There are two methods to upload the ultrasonic mode firmware :
   Please select the correct _**Product**_ type, _**Board version**_, and _**Serial port**_ according to your actual use. The mode should be **Ultrasonic**, so press the **Upgrade the Firmware** button. \
   For example, Nybble, NyBoard\_V1\_2, COM5 as follows:
 
-<figure><img src="../.gitbook/assets/image (489).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (575).png" alt=""><figcaption></figcaption></figure>
 
 #### Arduino IDE
 
@@ -53,7 +53,7 @@ There are two methods to upload the ultrasonic mode firmware :
 
 Use the latest OpenCat code to finish the setup. For example,  to modify the code for _**Nybble**_ as shown below:
 
-![](<../.gitbook/assets/image (172).png>)
+![](<../.gitbook/assets/image (258).png>)
 
 If you have already uploaded the latest OpenCat code to make Nybble walk, you only need to uncomment the **`#define ULTRASONIC`** at the beginning of OpenCat.ino, then upload the code.&#x20;
 
@@ -61,7 +61,7 @@ If you are unsure, you need to finish the [upload process for the standard mode]
 
 If the Ultrasonic code is uploaded correctly, you can see success messages printed on the [serial monitor](https://docs.petoi.com/arduino-ide/serial-monitor) of Arduino IDE. As shown below:
 
-<figure><img src="../.gitbook/assets/image (239).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (325).png" alt=""><figcaption></figcaption></figure>
 
 #### Arduino code demo
 
@@ -108,14 +108,14 @@ There are two methods to upload the firmware :
     Please select the correct _**Product**_ type, _**Board version**_, and _**Serial port**_ according to your actual use. The mode should be **Standard**, so press the **Upgrade the Firmware** button. \
     For example, Bittle, BiBoard\_V0\_2, COM5 as follows:
 
-    <figure><img src="../.gitbook/assets/image (513).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (599).png" alt=""><figcaption></figcaption></figure>
 
 #### Arduino IDE
 
 *   You can use [Arduino IDE](https://www.arduino.cc/en/software) to [upload the sketch](https://docs.petoi.com/arduino-ide/upload-sketch-for-biboard#id-2.-set-up-biboard)(_**OpenCatEsp32.ino**_). \
     Use the latest OpenCatESP32 code to finish the setup. For example,  to modify the code for _**Bittle**_ as shown below:<br>
 
-    <figure><img src="../.gitbook/assets/image (514).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (600).png" alt=""><figcaption></figcaption></figure>
 
 
 

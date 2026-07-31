@@ -23,7 +23,7 @@ There are two methods to upload the PIR mode firmware :
     Please select the correct _**Product**_ type, _**Board version**_, and _**Serial port**_ according to your actual use. The mode should be **PIR**, so press the **Upgrade the Firmware** button. \
     For example, Nybble, NyBoard\_V1\_2, COM5 as follows:<br>
 
-    <figure><img src="../.gitbook/assets/image (495).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (581).png" alt=""><figcaption></figcaption></figure>
 
 #### Arduino IDE
 
@@ -35,11 +35,11 @@ The code using this sensor has been integrated into the [**OpenCat**](https://gi
 
 With **NyBoard V1\_\***, you can choose **Arduino Uno**.&#x20;
 
-<figure><img src="../.gitbook/assets/image (122).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (208).png" alt=""><figcaption></figcaption></figure>
 
 #### Modify the code in the OpenCat.ino
 
-<figure><img src="../.gitbook/assets/image (451).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (537).png" alt=""><figcaption></figcaption></figure>
 
 ### Hardware setup
 
@@ -105,4 +105,4 @@ If you want to test a PIR motion sensor's function alone or learn more about its
 
 This demo sketch implements real-time printing of sensor detection results in the [serial monitor](https://docs.petoi.com/arduino-ide/serial-monitor) - when anyone moves within its detection range, print 1; otherwise, print 0.
 
-<figure><img src="../.gitbook/assets/image (211).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (297).png" alt=""><figcaption></figcaption></figure>

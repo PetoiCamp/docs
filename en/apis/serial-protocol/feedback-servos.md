@@ -32,7 +32,7 @@ The servos have to be all feedback servos to perform the following features:
   Create [a mobile app command](https://docs.petoi.com/mobile-app/controller#create-a-single-command) called "**replay**"(customizable) and use a space character as the code: `fr`  to which means **replay** to recall the taught movement.&#x20;
 *   The skill will also be printed on the [serial monitor](https://docs.petoi.com/arduino-ide/serial-monitor#biboard) (as pictured below), and you can import it into [SkillComposer](https://docs.petoi.com/desktop-app/skill-composer#import-the-skill) and the [smartphone app](https://docs.petoi.com/mobile-app/controller#import-your-local-customized-skill-created-by-the-skill-composer).<br>
 
-    <figure><img src="../../.gitbook/assets/image (593).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (691).png" alt=""><figcaption></figcaption></figure>
 
 {% embed url="https://youtu.be/vlHBf_dN4R0" %}
 

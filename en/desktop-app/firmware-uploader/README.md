@@ -23,7 +23,7 @@ For [**NyBoard**](https://docs.petoi.com/nyboard/overview), more detailed docume
 
 You can connect the computer to the mainboard using a USB cable, following the instructions on the subsequent sub-pages, which are specific to the robot's mainboard model. To see the sub-pages as in the following picture:
 
-<figure><img src="../../.gitbook/assets/image (601).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (699).png" alt=""><figcaption></figcaption></figure>
 
 ## Upload the firmware using the Petoi Desktop app
 
@@ -43,33 +43,33 @@ You can connect the computer to the mainboard using a USB cable, following the i
 
 If there is **no** serial port or **more than one** serial port are detected by the desktop app:
 
-<figure><img src="../../.gitbook/assets/image (573).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (671).png" alt=""><figcaption></figcaption></figure>
 
 After clicking the **Firmware Uploader** button,  there will be a message box prompt as follows:
 
-<figure><img src="../../.gitbook/assets/image (571).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (669).png" alt=""><figcaption></figcaption></figure>
 
 Please follow the prompts in the message box. \
 After clicking the **Confirm** button, If you complete the prompts within 10 seconds, the desktop app will automatically identify the serial port name connecting the robot to the computer.\
 If you complete the operation of unplugging and plugging the USB interface on the computer for more than 10 seconds, the desktop application will enter the manual selection of the serial port name mode：
 
-<figure><img src="../../.gitbook/assets/image (574).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (672).png" alt=""><figcaption></figcaption></figure>
 
 Click the **OK** button in the Warning message box first, then you can refresh the serial port list or select one of them (e.g. **COM3**) and click the **OK** button in the **Manual mode** window to open the Firmware Uploader interface as follows:
 
-<figure><img src="../../.gitbook/assets/image (270).png" alt=""><figcaption><p><strong>Firmware Uploader interface</strong></p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (356).png" alt=""><figcaption><p><strong>Firmware Uploader interface</strong></p></figcaption></figure>
 
 Once the Firmware Uploader interface is opened, you can also unplug and replug the USB cable from the COMPUTER side. The desktop app will automatically identify the serial port name connecting the robot to the computer.
 
-<figure><img src="../../.gitbook/assets/image (576).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (674).png" alt=""><figcaption></figcaption></figure>
 
 If unplug the **COM5** and replug it on the computer side, it will be discovered by the desktop app as follows:
 
-<figure><img src="../../.gitbook/assets/image (577).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (675).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (578).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (676).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (575).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (673).png" alt=""><figcaption></figcaption></figure>
 
 ### Select the correct options to upload the latest firmware.&#x20;
 
@@ -93,7 +93,7 @@ There's no correlation between the board (hardware) version and the code (softwa
 
 After the upload, the status bar will update the corresponding result, such as the success or failure of firmware uploading. If the uploading is successful, a message window of "Firmware upload complete!" will pop up simultaneously.
 
-<figure><img src="../../.gitbook/assets/image (411).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (497).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Note:&#x20;
@@ -106,20 +106,20 @@ Note:&#x20;
 
 If the uploading fails, the following message box will pop up:
 
-<figure><img src="../../.gitbook/assets/image (53) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (139).png" alt=""><figcaption></figcaption></figure>
 
 The log file is located at:
 
 *   For Windows: \
     The log file is in the same directory as **UI.exe**<br>
 
-    <figure><img src="../../.gitbook/assets/image (54) (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (140).png" alt=""><figcaption></figcaption></figure>
 *   For macOS:\
     You can check the log file as follows:<br>
 
-    <figure><img src="../../.gitbook/assets/image (55) (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (141).png" alt=""><figcaption></figcaption></figure>
 
-    <figure><img src="../../.gitbook/assets/image (56) (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (142).png" alt=""><figcaption></figcaption></figure>
 
 When you contact our **support@petoi.com**, please attach the log file to your email.&#x20;
 

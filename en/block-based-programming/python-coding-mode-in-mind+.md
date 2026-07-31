@@ -4,9 +4,9 @@
 
 If you are familiar with the Petoi coding blocks and Python language, you can change to the **Code** mode in Mind+ as follows:
 
-<figure><img src="../.gitbook/assets/image (417).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (503).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (419).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (505).png" alt=""><figcaption></figcaption></figure>
 
 The **Code** mode is a Python3 development environment. You can write any Python script in it and call all the API interfaces of the PetoiRobot library imported by Mind+.&#x20;
 

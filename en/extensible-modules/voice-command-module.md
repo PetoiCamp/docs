@@ -26,7 +26,7 @@ Connecting to the NyBoard with wire as shown in the following picture, connect t
 
 *   You can use the [Firmware Uploader ](https://docs.petoi.com/desktop-app/firmware-uploader#select-the-correct-options-to-upload-the-latest-firmware)within the Petoi Desktop App.<br>
 
-    <figure><img src="../.gitbook/assets/image (497).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (583).png" alt=""><figcaption></figcaption></figure>
 
 #### Arduino IDE
 
@@ -34,7 +34,7 @@ Connecting to the NyBoard with wire as shown in the following picture, connect t
 
 The module code is integrated into the [**OpenCat**](https://github.com/PetoiCamp/OpenCat) project. Uncomment the line **`#define VOICE`**  in the **OpenCat.ino**, as shown in the figure below. Then, use Arduino IDE to upload the sketch to the robot's main board. The robot will work in **Voice mode.** This sketch will allow the robot to behave under voice commands.&#x20;
 
-<figure><img src="../.gitbook/assets/image (326).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (412).png" alt=""><figcaption></figcaption></figure>
 
 ## BiBoard
 
@@ -44,13 +44,13 @@ The module code is integrated into the [**OpenCat**](https://github.com/PetoiCam
 
 It is built into the [**BiBoard V0's extension hat**](https://docs.petoi.com/biboard/biboard-extension-hat#peripherals) as follows:
 
-<figure><img src="../.gitbook/assets/image (74).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (160).png" alt=""><figcaption></figcaption></figure>
 
 #### BiBoard V1
 
 It is built into the [BiBoard V1](https://docs.petoi.com/biboard/biboard-v1-guide) board as follows:
 
-<figure><img src="../.gitbook/assets/image (627).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (726).png" alt=""><figcaption></figcaption></figure>
 
 ### Software setup
 
@@ -173,7 +173,7 @@ _**`^X65,99;!1000;X65,98;!1000;X65,97`**_
 
 To reset the voice module to English mode. &#x20;
 
-<figure><img src="../.gitbook/assets/image (73).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (159).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 _**`X65,99`**_, or input _**`XAc`**_ in the [serial monitor](https://docs.petoi.com/arduino-ide/serial-monitor) enables the voice module.
@@ -182,7 +182,7 @@ _**`X65,99`**_, or input _**`XAc`**_ in the [serial monitor](https://docs.petoi.
 
 _**`X65,97`**_ or  input _**`XAa`**_ in the serial monitor is equivalent to saying **Bing-Bing**, but excludes the chance that the voice is not recognized. Then you can try to say **Play sound** again.&#x20;
 
-<img src="../.gitbook/assets/image (148).png" alt="" data-size="original">
+<img src="../.gitbook/assets/image (234).png" alt="" data-size="original">
 {% endhint %}
 
 #### Desktop app:
@@ -247,13 +247,13 @@ If you have recorded a voice command and the corresponding custom reply is not a
 
 Upload the demo sketch **testVoiceCommander.ino**, and you can see every serial command that is sent to MCU(including the custom voice command if you have recorded it)
 
-<figure><img src="../.gitbook/assets/image (365).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (451).png" alt=""><figcaption></figcaption></figure>
 
 You can open [the serial monitor](https://docs.petoi.com/arduino-ide/serial-monitor) to check the raw return values of every voice command.&#x20;
 
-<figure><img src="../.gitbook/assets/image (275).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (361).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (373).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (459).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 After you speak the voice command to the robot, the **Returned value** (**`X A 11`** or **`X A 21 kup`**) is the corresponding serial command sent to the mainboard MCU. The third number(11 or 21) is an invisible character. To understand it, we convert it to a numeric value and print it out.
@@ -263,7 +263,7 @@ After you speak the voice command to the robot, the **Returned value** (**`X A 1
 
 The test sketch is in the OpenCat repository on GitHub (specific path: OpenCat/ModuleTests/testVoiceCommander). You can visit our GitHub repository [https://github.com/PetoiCamp/OpenCat](https://github.com/PetoiCamp/OpenCat) to download the complete code, as shown in the following picture:
 
-<figure><img src="../.gitbook/assets/image (256).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (342).png" alt=""><figcaption></figcaption></figure>
 
 ### Serial interface
 

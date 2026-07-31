@@ -30,7 +30,7 @@ To connect the robot's mainboard to the computer, please follow the instructions
 
 Open the [**Petoi Desktop App**](https://github.com/PetoiCamp/OpenCat/releases) (for Windows: UI.exe / for Mac: Petoi Desktop App), click the "**Skill Composer**" button, and open the skill composer interface.&#x20;
 
-![](<../../.gitbook/assets/image (382).png>)
+![](<../../.gitbook/assets/image (468).png>)
 
 ### The Skill Composer Interface
 
@@ -58,7 +58,7 @@ Note: Most of the buttons on the interface have a tooltip when the mouse hovers 
 
 ### Connection and State Dials
 
-<figure><img src="../../.gitbook/assets/image (252).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (338).png" alt=""><figcaption></figcaption></figure>
 
 #### Listening / Connect button
 
@@ -82,13 +82,13 @@ In certain experimental modes (e.g. [RandomMind mode](https://docs.petoi.com/des
 
 ### Send a serial command
 
-<div align="left"><figure><img src="../../.gitbook/assets/image (190).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/image (276).png" alt=""><figcaption></figcaption></figure></div>
 
 Like the [serial monitor](https://docs.petoi.com/arduino-ide/serial-monitor), you can enter a [serial command](https://docs.petoi.com/apis/serial-protocol) in the text box and send it to the robot by pressing the **Enter** key or clicking the **Send** button.
 
 ### Preset Postures
 
-![](<../../.gitbook/assets/image (334).png>)
+![](<../../.gitbook/assets/image (420).png>)
 
 A few preset static postures move the robot's joints to specific positions. You can use them as a starting point to build your motion sequence. We usually start with the "balance" posture, with the robot standing on all four legs.
 
@@ -96,7 +96,7 @@ You can switch between different postures and observe how the sliders in the **J
 
 ### Joint Controller
 
-![](<../../.gitbook/assets/image (360).png>)
+![](<../../.gitbook/assets/image (446).png>)
 
 The angle sliders can show the robot's current joint angles. They can reversely rotate the robot's joints if you change their values. You can drag the slider bar for large angle adjustments or click above or below the slider bar for fine adjustments (by 1 degree). Some joints will have smaller accessible ranges than the sliders. Try to use angles between -125 and 125 degrees. Sending larger angles will increase the response time.
 
@@ -119,7 +119,7 @@ You can also control the robot's whole body joints with the sliders in the cente
 
 ### Skill Editor
 
-<figure><img src="../../.gitbook/assets/image (295).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (381).png" alt=""><figcaption></figcaption></figure>
 
 The previous functions can modify a single posture. The Skill Editor is a stop-motion animation scheduler. You can add, delete, and insert frames of poses and make the robot perform continuous and smooth motions.
 
@@ -155,7 +155,7 @@ You can click the "<mark style="color:red;">**<**</mark>" button (**the 8th item
 
 You may lose track of what each frame holds with multiple edits to the frame list. Switching to individual frames can be time-consuming. We provide a "**Note**" field (**the 7th item** of a frame) where you can add short keywords to identify the frames. By default, a random animal name will be added to a frame when created.
 
-<figure><img src="../../.gitbook/assets/image (385).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (471).png" alt=""><figcaption></figcaption></figure>
 
 ### Bound joints and passed-through edits
 
@@ -202,7 +202,7 @@ You can use the "<mark style="color:red;">**Restart**</mark>" button to clear th
 
 If you need some consecutive action frames in [the action frame list](./#skill-editor) to run multiple times in a loop, you can first enter the number of loops in the **Repeat** text box above [the action frame list](./#skill-editor) (on the **left side** of the label "**Set**"), and then use the left mouse button to select them in turn, The index numbers (**the 1st item** of a frame) of the **first** and **last** two frames of the continuous action frame that want to achieve cyclic motion (the index number button will appear in a recessed state after selection), as shown in the following figure:
 
-<figure><img src="../../.gitbook/assets/image (215).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (301).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 If you enter **-1** in the **Repeat** text box, the looping action frames will keep looping forever unless you press the reset button on the main board of the robot.

@@ -2,11 +2,11 @@
 
 The calibrator interface for Bittle X+Arm is as follows:
 
-<figure><img src="../../.gitbook/assets/image (610).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (709).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 The interfaces above will be displayed when you calibrate for the first time. You can also click to open the upper-right menu in the control panel and select **Calibrate** to re-access.\
-![](<../../.gitbook/assets/image (611).png>)
+![](<../../.gitbook/assets/image (710).png>)
 {% endhint %}
 
 **For the** pre-assembled kit, you can directly power on the robot and use the mobile app to fine-tune all joints.
@@ -20,7 +20,7 @@ Note:
 
 You must use the neck section with a J-hook (as pictured below) to avoid the neck from falling when using this robot arm.
 
-<img src="../../.gitbook/assets/image (594).png" alt="" data-size="original">      ![](<../../.gitbook/assets/image (614).png>)
+<img src="../../.gitbook/assets/image (692).png" alt="" data-size="original">      ![](<../../.gitbook/assets/image (713).png>)
 {% endhint %}
 
 Installing the neck servo is the same as [installing the head](bittle.md#install-the-head) of Bittle.

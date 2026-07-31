@@ -12,7 +12,7 @@ The module is also called **USB Adapter**. It uses a CH340C USB bridge. Windows 
 Do not plug in the NyBoard and the other module(WiFi or Bluetooth) at the same time! That will block the serial port.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/image (183).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (269).png" alt=""><figcaption></figcaption></figure>
 
 ## Connect NyBoard
 

@@ -12,7 +12,7 @@ When you use a [USB uploader](https://docs.petoi.com/communication-modules/usb-d
 
 For example, for Windows:
 
-<figure><img src="../.gitbook/assets/image (124).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (210).png" alt=""><figcaption></figcaption></figure>
 
 ### BiBoard V0 USB Driver to access the serial port&#x20;
 
@@ -22,7 +22,7 @@ When you use a **USB Type-C**  interface data cable to upload the firmware for B
 
 For example, for Windows:
 
-<figure><img src="../.gitbook/assets/image (125).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (211).png" alt=""><figcaption></figcaption></figure>
 
 #### Mac
 
@@ -60,7 +60,7 @@ When you use a USB type-C data cable to upload the firmware for the **mainboard.
 
 * In Windows, if there is **no** serial port in the port list of **Device Manager**:
 
-<figure><img src="../.gitbook/assets/image (541).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (639).png" alt=""><figcaption></figcaption></figure>
 
 *   In Mac, open the **Terminal** program under the **Applications**-**Utilities** folder and type the following commands. If no serial device name starting with "_**tty.wchusbserial**_" or "_**cu.wchusbserial**_" is found:
 

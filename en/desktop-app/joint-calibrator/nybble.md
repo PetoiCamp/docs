@@ -2,7 +2,7 @@
 
 The joint calibration interface for Nybble in the Petoi Desktop App is as follows:
 
-<figure><img src="../../.gitbook/assets/image (585).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (683).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 The servo slider is not available in the light yellow background area in the interface.

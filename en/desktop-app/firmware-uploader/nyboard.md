@@ -4,7 +4,7 @@ Use the [**USB uploader for NyBoard**](https://docs.petoi.com/upload-firmware/ny
 
 For more details, please refer to the [Connect NyBoard](https://docs.petoi.com/communication-modules/usb-downloader-ch340c#connect-nyboard) section in the USB uploader module for specific steps.
 
-<figure><img src="../../.gitbook/assets/image (414).png" alt=""><figcaption><p>NyBoard</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (500).png" alt=""><figcaption><p>NyBoard</p></figcaption></figure>
 
 ## NyBoard Version
 
@@ -19,7 +19,7 @@ For **NyBoard V1\_1**, the board version number is here:
 
 Dial the I2C switch(Sw2) to the "**Arduino**" side
 
-<img src="../../.gitbook/assets/image (144).png" alt="" data-size="original">
+<img src="../../.gitbook/assets/image (230).png" alt="" data-size="original">
 
 The I2C switch changes the master of I2C devices (gyro/accelerometer, servo driver, external EEPROM). On default “Arduino”, NyBoard uses the onboard ATmega328P as the master chip; On “RPi”, NyBoard uses external chips connected through the I2C ports (SDA, SCL) as the master chip. Always select "Arduino" unless you can connect the I2C devices from the external chip.&#x20;
 {% endhint %}
@@ -49,7 +49,7 @@ After the **Parameters** firmware has been successfully uploaded, the board runs
 
 *   Reset joint offsets? (Y/N)<br>
 
-    <figure><img src="../../.gitbook/assets/image (408).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (494).png" alt=""><figcaption></figcaption></figure>
 
 Select "Yes, " and the program will reset all servo calibration parameters to zero. The status bar will update the corresponding process and result in real time.
 
@@ -57,7 +57,7 @@ Select "No" to preserve the calibration value(so that you don't need to calibrat
 
 {% hint style="info" %}
 For software version **1.0**, there is a warning message window of "Update Instincts? (Y/N)"   will pop up as follows:\
-![](<../../.gitbook/assets/image (412).png>)
+![](<../../.gitbook/assets/image (498).png>)
 
 If you select "Yes," the program will upload all skill configuration parameters, and the status bar will update the corresponding process and result in real-time.
 
@@ -70,7 +70,7 @@ For software version **2.0**, this choice is automatically processed as Y in the
 
 *   Calibrate IMU? (Y/N)<br>
 
-    <figure><img src="../../.gitbook/assets/image (409).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (495).png" alt=""><figcaption></figcaption></figure>
 
 Select "Yes, " and the program will calibrate the gyroscope (IMU) to balance the robot correctly. The status bar will update the corresponding process and result in real time.
 
@@ -85,7 +85,7 @@ Note:&#x20;
 
 When all the steps are completed, a message window will appear showing "Parameter initialization complete!" You **must** confirm to proceed to the second round of uploading the **Main functional** firmware.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (410).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (496).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="danger" %}
 ### Calibrate the servo controller chip PCA9685 on the NyBoard.

@@ -6,13 +6,13 @@ Please follow the following steps to install the Arduino IDE:
 
 ## Check the type of your OS version
 
-<figure><img src="../.gitbook/assets/image (481).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (567).png" alt=""><figcaption></figcaption></figure>
 
 ## Download package
 
 Open the website ([www.arduino.cc/en/software](https://www.arduino.cc/en/software)) and download the corresponding type of Legacy Arduino IDE:
 
-<figure><img src="../.gitbook/assets/image (482).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (568).png" alt=""><figcaption></figcaption></figure>
 
 ## Installation
 
@@ -33,21 +33,21 @@ sudo ./install.sh
 
 You can open the **Arduino IDE** as follows:
 
-<figure><img src="../.gitbook/assets/image (100).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (186).png" alt=""><figcaption></figcaption></figure>
 
 ### NyBoard
 
-For more details, please refer to [Upload Sketch for NyBoard](https://docs.petoi.com/\~/changes/MnaoHQ6wOvffal3XIPZR/arduino-ide/upload-sketch-for-nyboard).
+For more details, please refer to [Upload Sketch for NyBoard](https://docs.petoi.com/~/changes/MnaoHQ6wOvffal3XIPZR/arduino-ide/upload-sketch-for-nyboard).
 
 After using the USB uploader and USB data cable to connect the NyBoard and Chromebook, you will see a prompt: Please click _**Connect to Linux**_**.**
 
-<figure><img src="../.gitbook/assets/image (101).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (187).png" alt=""><figcaption></figcaption></figure>
 
 and check in the **Settings** interface, and it should be enabled as follows:
 
-<figure><img src="../.gitbook/assets/image (102).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (188).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (103).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (189).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 After downloading the project file **OpenCat-main.zip** from GitHub: [https://github.com/PetoiCamp/OpenCat](https://github.com/PetoiCamp/OpenCat), use the following commands to unzip it to the _**Downloads**_ folder.
@@ -60,17 +60,17 @@ After downloading the project file **OpenCat-main.zip** from GitHub: [https://gi
 
 ### BiBoard
 
-For more details, please refer to [Upload Sketch for BiBoard](https://docs.petoi.com/\~/changes/MnaoHQ6wOvffal3XIPZR/arduino-ide/upload-sketch-for-biboard).
+For more details, please refer to [Upload Sketch for BiBoard](https://docs.petoi.com/~/changes/MnaoHQ6wOvffal3XIPZR/arduino-ide/upload-sketch-for-biboard).
 
 After using the USB data cable to connect the BiBoard and Chromebook, you will see a prompt: Please click _**Connect to Linux**_**.**
 
-<figure><img src="../.gitbook/assets/image (104).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (190).png" alt=""><figcaption></figcaption></figure>
 
 and check in the **Settings** interface, and it should be enabled as follows:
 
-<figure><img src="../.gitbook/assets/image (102).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (188).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (105).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (191).png" alt=""><figcaption></figcaption></figure>
 
 Use the following commands to install the library pyserial for uploading the sketch for BiBoard
 

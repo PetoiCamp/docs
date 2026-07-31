@@ -19,20 +19,20 @@ Linux is off by default. You can turn it on at any time from Settings.
 ### **Accessing Linux environment:**
 
 *   You can access your Linux environment through the terminal app in your Chromebook launcher.\
-    ![](<../.gitbook/assets/image (474).png>)
+    ![](<../.gitbook/assets/image (560).png>)
 
-    <figure><img src="../.gitbook/assets/image (477).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (563).png" alt=""><figcaption></figcaption></figure>
 *   Files created in Linux are stored in a container and are separate from Chrome OS files. You can access them using the "Linux files" app.\
-    ![](<../.gitbook/assets/image (475).png>)
+    ![](<../.gitbook/assets/image (561).png>)
 
-    <figure><img src="../.gitbook/assets/image (476).png" alt=""><figcaption></figcaption></figure>
-*   You can set the shared folders in the file browser and manage them in the Settings![](<../.gitbook/assets/image (485).png>):<br>
+    <figure><img src="../.gitbook/assets/image (562).png" alt=""><figcaption></figcaption></figure>
+*   You can set the shared folders in the file browser and manage them in the Settings![](<../.gitbook/assets/image (571).png>):<br>
 
-    <figure><img src="../.gitbook/assets/image (478).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (564).png" alt=""><figcaption></figcaption></figure>
 
-    <figure><img src="../.gitbook/assets/image (479).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (565).png" alt=""><figcaption></figcaption></figure>
 
-    <figure><img src="../.gitbook/assets/image (480).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (566).png" alt=""><figcaption></figcaption></figure>
 
 ## Update and install development tools:
 

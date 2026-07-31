@@ -6,7 +6,7 @@ BiBoard Hat V1.0 is the extension board of BiBoard V0, which allows for convenie
 
 ## Connection to the BiBoard
 
-<figure><img src="../.gitbook/assets/image (487).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (573).png" alt=""><figcaption></figcaption></figure>
 
 ## Peripherals
 
@@ -16,7 +16,7 @@ The extension hat has an onboard voice command module and four grove sockets.
 * 1x I2C port （GPIO21, 22). It's already used by the main program to read sensors. If you use the BiBoard as a regular ESP32 board without Bittle's firmware, they can be configured as regular GPIO pins to read and write.&#x20;
 * 2x input-only pins (GPIO 34, 35, 36, 39).
 
-<figure><img src="../.gitbook/assets/image (209).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (295).png" alt=""><figcaption></figcaption></figure>
 
 <table><thead><tr><th width="93.33333333333331">No.</th><th width="272">Module</th><th>Introducion</th></tr></thead><tbody><tr><td>1</td><td><a href="https://docs.petoi.com/extensible-modules/voice-command-module">Voice command module</a></td><td>A built-in module on the BiBoard</td></tr><tr><td>2</td><td>UART2/Voice command switch</td><td>Connect grove port to UART2 or the Voice command module</td></tr><tr><td>3</td><td>4 Gove sockets</td><td></td></tr><tr><td>4</td><td>Inter-board connectors</td><td>Connect the Grove ports to the top BiBoard</td></tr></tbody></table>
 
@@ -44,5 +44,5 @@ UART2 shares the GPIO ports with the voice command module. When the switch is di
 
 The function of the switch is shown in the figure below：
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (551).png" alt=""><figcaption></figcaption></figure>
 

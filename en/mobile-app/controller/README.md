@@ -20,7 +20,7 @@ The built-in postures and behaviors can be triggered by pressing the buttons. Do
 
 You can press the Import commands button in the menu list (as follows) to import the command buttons via a config file (\*.json) .
 
-<figure><img src="../../.gitbook/assets/image (612).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (711).png" alt=""><figcaption></figcaption></figure>
 
 The extra configuration and skills config file, please refer to the subpage:
 
@@ -33,7 +33,7 @@ The extra configuration and skills config file, please refer to the subpage:
 * **Double-tap** the command button to edit it.&#x20;
 * You can also create a customized single command/group command by pressing the "+" button.
 
-<figure><img src="../../.gitbook/assets/image (434).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (520).png" alt=""><figcaption></figcaption></figure>
 
 ### Create a single command
 
@@ -133,7 +133,7 @@ A more detailed command table can be found in the [Serial Protocol](https://docs
 
 You can send the skill file to your phone using Messenger or email and open the file on the phone using the Petoi App. A button will be created for the new skill; you can see it when you open the control panel.
 
-<figure><img src="../../.gitbook/assets/image (470).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (556).png" alt=""><figcaption></figcaption></figure>
 
 #### Import new skills from the skill library on GitHub
 
@@ -163,7 +163,7 @@ After pressing the **Create Group Command** button, you can see the following in
 
 You can name the command group in the **Name** text box and add the command to the **Command Group** list by clicking the command button in the **Command Library** selection box. In the **Command Group** list, you can _**press and hold**_ the command button and **drag** to change the command position.&#x20;
 
-Click the **Test** or **Play (**![](<../../.gitbook/assets/image (436).png>)**)** button to test the function of the command group. click the **Pause (**![](<../../.gitbook/assets/image (435).png>)**)** button to interrupt the command list execution flow.
+Click the **Test** or **Play (**![](<../../.gitbook/assets/image (522).png>)**)** button to test the function of the command group. click the **Pause (**![](<../../.gitbook/assets/image (521).png>)**)** button to interrupt the command list execution flow.
 
 Click the **Delete** button to Delete the group command.
 

@@ -36,7 +36,7 @@ Biboard V1 is a development board based on the high-performance ESP32 MINI 1 mod
 
 ## Modules and functions
 
-<figure><img src="../.gitbook/assets/image (535).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (621).png" alt=""><figcaption></figcaption></figure>
 
 <table><thead><tr><th width="110">Part No.</th><th>Module &#x26; Function</th></tr></thead><tbody><tr><td>1</td><td>Programmable LED [1]</td></tr><tr><td>2</td><td>DC-DC chip</td></tr><tr><td>3</td><td>12 x PWM servo socket</td></tr><tr><td>4</td><td>MPU6050 gyroscope</td></tr><tr><td>5</td><td>Voice command Module</td></tr><tr><td>6</td><td>External EEPROM [2]</td></tr><tr><td>7</td><td>Grove Sockets (G1: UART2; G2: I2C; G3: 2x Analog input; G4: 2x Analog input)</td></tr><tr><td>8</td><td>Speaker</td></tr><tr><td>9</td><td>2.54mm Battery Input</td></tr><tr><td>10</td><td>Raspberry Pi port</td></tr><tr><td>11</td><td>ESP32 Mini</td></tr><tr><td>12</td><td>CH343P serial chip</td></tr><tr><td>13</td><td>BOOT button [3]</td></tr><tr><td>14</td><td>Reset button</td></tr><tr><td>15</td><td>8.4V Power indicator (<mark style="color:orange;">Yellow</mark> LED)</td></tr><tr><td>16</td><td>5V power indicator (<mark style="color:blue;">Blue</mark> LED)</td></tr><tr><td>17</td><td>Touch pad socket</td></tr></tbody></table>
 

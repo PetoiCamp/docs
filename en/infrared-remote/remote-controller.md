@@ -12,7 +12,7 @@ The infrared receiver for **Bittle X** (mainboard type: BiBoard V0) is on the mi
 
 Note that Bittle X V2 comes with BiBoard Vo and doesn't support the infrared remote controller.
 
-<figure><img src="../.gitbook/assets/image (602).png" alt=""><figcaption><p>BiBoard V0_x</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (700).png" alt=""><figcaption><p>BiBoard V0_x</p></figcaption></figure>
 
 #### NyBoard V1
 

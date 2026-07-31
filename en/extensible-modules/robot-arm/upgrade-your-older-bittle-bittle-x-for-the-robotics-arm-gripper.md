@@ -45,7 +45,7 @@ Mode: **Standard**<br>
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (600).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (698).png" alt=""><figcaption></figcaption></figure>
 
 ## 3. Wiring
 

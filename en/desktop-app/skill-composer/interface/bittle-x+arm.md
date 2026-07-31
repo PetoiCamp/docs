@@ -2,4 +2,4 @@
 
 The interface for Bittle X+Arm:
 
-<figure><img src="../../../.gitbook/assets/image (579).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (677).png" alt=""><figcaption></figcaption></figure>

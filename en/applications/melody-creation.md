@@ -11,7 +11,7 @@ There are two ways to play a melody with the robot:
 
 You can use this coding block to make one tone.&#x20;
 
-<div align="left"><figure><img src="../.gitbook/assets/image (107).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../.gitbook/assets/image (193).png" alt=""><figcaption></figcaption></figure></div>
 
 <figure><img src="../.gitbook/assets/mind+ToneExample.png" alt=""><figcaption></figcaption></figure>
 
@@ -234,7 +234,7 @@ Following the rules, generate the melody for Jingle Bells.
 
 #### Screenshot:
 
-<figure><img src="../.gitbook/assets/geminiMelody.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/geminiMelody (2).png" alt=""><figcaption></figcaption></figure>
 
 You may share your prompt, which works directly with our community, at [www.petoi.camp](https://www.petoi.camp).&#x20;
 

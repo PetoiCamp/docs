@@ -29,7 +29,7 @@ There are two methods to upload the touch mode firmware :
   Please select the correct _**Product**_ type, _**Board version**_, and _**Serial port**_ according to your actual use. The mode should be **Touch**, so press the **Upgrade the Firmware** button. \
   For example, Nybble, NyBoard\_V1\_2, COM5 as follows:
 
-<figure><img src="../.gitbook/assets/image (493).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (579).png" alt=""><figcaption></figcaption></figure>
 
 #### Arduino IDE
 
@@ -41,11 +41,11 @@ The code using this sensor has been integrated into the [**OpenCat**](https://gi
 
 With **NyBoard V1\_\***, you can choose **Arduino Uno**.&#x20;
 
-<figure><img src="../.gitbook/assets/image (122).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (208).png" alt=""><figcaption></figcaption></figure>
 
 For example,  to modify the code for _**Bittle**_ as shown below:
 
-<figure><img src="../.gitbook/assets/image (440).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (526).png" alt=""><figcaption></figcaption></figure>
 
 #### Arduino module test code
 
@@ -61,12 +61,12 @@ This demo sketch implements real-time printing of the detection values of D6 and
 
 1.  &#x20;You can upload the firmware via the Petoi Desktop App:
 
-    ![](<../.gitbook/assets/image (460).png>)
+    ![](<../.gitbook/assets/image (546).png>)
 
 {% hint style="info" %}
 Or you can upload the **OpenCat.ino** as follows, uncomment the line **`#define GROVE_SERIAL_PASS_THROUGH`** in the **OpenCat.ino:**
 
-<img src="../.gitbook/assets/image (229).png" alt="" data-size="original">
+<img src="../.gitbook/assets/image (315).png" alt="" data-size="original">
 {% endhint %}
 
 {% hint style="success" %}
@@ -76,7 +76,7 @@ For BiBoard, you can skip this step.
 &#x20;2\.    Follow [the instructions](https://docs.petoi.com/block-based-programming/petoi-coding-blocks#import-petoi-mind+-extension-library) to import the Petoi Coding Blocks in the app **Mind+**, and load the Mind+ code file.
 
 3. &#x20;Connect the robot and computer with the [USB adapter](https://docs.petoi.com/communication-modules/usb-downloader-ch340c)(USB uploader) or [Bluetooth module](https://docs.petoi.com/communication-modules/dual-mode-bluetooth).
-4. &#x20;Power on the robot and click the **Run** button ![](<../.gitbook/assets/image (208).png>) in **Mind+.**<br>
+4. &#x20;Power on the robot and click the **Run** button ![](<../.gitbook/assets/image (294).png>) in **Mind+.**<br>
 
 <figure><img src="../.gitbook/assets/Touch_mind+.png" alt=""><figcaption></figcaption></figure>
 
@@ -114,7 +114,7 @@ There are two methods to upload the firmware :
     Please select the correct _**Product**_ type, _**Board version**_, and _**Serial port**_ according to your actual use. The mode should be **Standard**, so press the **Upgrade the Firmware** button. \
     For example, Bittle, BiBoard\_V0\_2, COM5 as follows:
 
-    <figure><img src="../.gitbook/assets/image (513).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (599).png" alt=""><figcaption></figcaption></figure>
 
 #### Arduino IDE
 
@@ -122,7 +122,7 @@ There are two methods to upload the firmware :
 
     Use the latest OpenCatESP32 code to finish the setup. For example,  to modify the code for _**Bittle**_ as shown below:<br>
 
-    <figure><img src="../.gitbook/assets/image (514).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (600).png" alt=""><figcaption></figcaption></figure>
 
 
 

@@ -14,13 +14,13 @@ The function partition for BiBoard is shown below:
 
 Block diagram for BiBoard is shown below:
 
-![](<../.gitbook/assets/image (206).png>)
+![](<../.gitbook/assets/image (292).png>)
 
 ## 3. Module details:
 
 ### 3.1 Power
 
-![](<../.gitbook/assets/image (186).png>)
+![](<../.gitbook/assets/image (272).png>)
 
 There're 2 ways to power the BiBoard: USB 5V and battery socket 7.4V.
 
@@ -90,10 +90,10 @@ This socket is used for analog input extension, you can try to connect foot pres
 
 This socket is used for bus extension of the ESP32.
 
-![](<../.gitbook/assets/image (298).png>)
+![](<../.gitbook/assets/image (384).png>)
 
 ### 5.3 Raspberry Pi interface (P17)
 
 You can use this interface to connect to the Raspberry Pi, but you cannot directly mount the Raspberry Pi above the BiBoard. Use wires or adapters instead.
 
-![](<../.gitbook/assets/image (228).png>)
+![](<../.gitbook/assets/image (314).png>)

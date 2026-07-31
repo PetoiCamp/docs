@@ -4,11 +4,11 @@ Use the [**USB Type-C data cable for BiBoard V0**](https://docs.petoi.com/upload
 
 ## **BiBoard V0 version**
 
-<figure><img src="../../.gitbook/assets/image (413).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (499).png" alt=""><figcaption></figcaption></figure>
 
 You can find the board version number on the BiBoard V0:
 
-<figure><img src="../../.gitbook/assets/image (430).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (516).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 On the pre-assembled Bittle X, you can check the version information of BiBoard like this by taking a picture and zooming in to see the version information:
@@ -31,7 +31,7 @@ After clicking the **Factory Reset** button, the uploading process will start im
 
 1.  Reset joint offsets? (Y/N)<br>
 
-    <figure><img src="../../.gitbook/assets/image (408).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (494).png" alt=""><figcaption></figcaption></figure>
 
 Select **Yes**, and the program will reset all servo calibration parameters to zero. The status bar will update the corresponding process and result in real time.
 
@@ -39,7 +39,7 @@ Select **No** to preserve the calibration value(so that you don't need to calibr
 
 2. Calibrate IMU? (Y/N)<br>
 
-<figure><img src="../../.gitbook/assets/image (409).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (495).png" alt=""><figcaption></figcaption></figure>
 
 Select **Yes**,  and the program will calibrate the gyroscope (IMU) to balance the robot correctly. The status bar will update the corresponding process and result in real time.
 

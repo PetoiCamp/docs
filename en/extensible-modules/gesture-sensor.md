@@ -25,7 +25,7 @@ There are two methods to upload the gesture mode firmware :
     Please select the correct _**Product**_ type, _**Board version**_, and _**Serial port**_ according to your actual use. The mode should be **Gesture**, so press the **Upgrade the Firmware** button. \
     For example, Nybble, NyBoard\_V1\_2, COM5 as follows:<br>
 
-    <figure><img src="../.gitbook/assets/image (494).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (580).png" alt=""><figcaption></figcaption></figure>
 
 #### Arduino IDE
 
@@ -37,11 +37,11 @@ The code using this sensor has been integrated into the [**OpenCat**](https://gi
 
 With **NyBoard V1\_\***, you can choose **Arduino Uno**.&#x20;
 
-<figure><img src="../.gitbook/assets/image (122).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (208).png" alt=""><figcaption></figcaption></figure>
 
 #### Modify the code in the OpenCat.ino
 
-<figure><img src="../.gitbook/assets/image (459).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (545).png" alt=""><figcaption></figcaption></figure>
 
 ### Hardware setup
 
@@ -113,4 +113,4 @@ Before uploading the demo sketch, you must first set up the development environm
 
 This testing sketch implements real-time printing of various directional gestures (up, down, left, and right) made by the user in front of the gesture sensor in the serial monitor.
 
-<figure><img src="../.gitbook/assets/image (247).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (333).png" alt=""><figcaption></figcaption></figure>

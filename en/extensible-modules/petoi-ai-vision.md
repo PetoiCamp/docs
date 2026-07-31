@@ -4,27 +4,27 @@
 
 Petoi AI Vision Module is based on the Arm Cortex-M55, and Ethos-U55 embedded vision module. The Ethos-U55 has 64 to 512 GOP/s of arithmetic power to meet the growing demand for downloading machine learning.
 
-<figure><img src="../.gitbook/assets/image (4) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (84).png" alt=""><figcaption></figcaption></figure>
 
 ## Hardware setup <a href="#hardware-setup-1" id="hardware-setup-1"></a>
 
 ### BiBoard V0
 
-<figure><img src="../.gitbook/assets/image (596).png" alt="Bittle X: BiBoard V0 with AI vision module"><figcaption><p>Bittle X</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (694).png" alt="Bittle X: BiBoard V0 with AI vision module"><figcaption><p>Bittle X</p></figcaption></figure>
 
 ### BiBoard V1
 
-<figure><img src="../.gitbook/assets/image (605).png" alt="Bittle X: BiBoard V1 with AI vision module"><figcaption><p>Bittle X</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (703).png" alt="Bittle X: BiBoard V1 with AI vision module"><figcaption><p>Bittle X</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (605) (1).png" alt="Bittle X+Arm: BiBoard V1 with AI vision module"><figcaption><p>Bittle X+Arm</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (704).png" alt="Bittle X+Arm: BiBoard V1 with AI vision module"><figcaption><p>Bittle X+Arm</p></figcaption></figure>
 
 Fix the end connected to the camera to the robot's head (included in Bittle's / Bittle X's mouth or attached to Bittle X+Arm's robotic arm).
 
 {% hint style="info" %}
 If you use the version of Petoi Desktop App <= **V1.2.5**,  you need to connect the Petoi AI vision module to the following Grove socket:\
-<img src="../.gitbook/assets/image (597).png" alt="Bittle X" data-size="original"><br>
+<img src="../.gitbook/assets/image (695).png" alt="Bittle X" data-size="original"><br>
 
-<img src="../.gitbook/assets/image (595).png" alt="Bittle X+Arm" data-size="original">
+<img src="../.gitbook/assets/image (693).png" alt="Bittle X+Arm" data-size="original">
 {% endhint %}
 
 ## Software setup <a href="#software-setup-1" id="software-setup-1"></a>
@@ -72,11 +72,11 @@ For how to use this web debug GUI, please refer to:
 {% hint style="info" %}
 If the camera mode can't be activated, as follows:
 
-<img src="../.gitbook/assets/image (551).png" alt="" data-size="original">
+<img src="../.gitbook/assets/image (649).png" alt="" data-size="original">
 
 You can use the [web debug GUI ](https://sensecraft.seeed.cc/ai/#/device/local)to upgrade the camera firmware and upload the Face Detection model.
 
-<img src="../.gitbook/assets/image (552).png" alt="" data-size="original">
+<img src="../.gitbook/assets/image (650).png" alt="" data-size="original">
 {% endhint %}
 
 {% hint style="warning" %}
@@ -86,7 +86,7 @@ Or you can install the library in the Library Manager of the Arduino IDE as foll
 
 <img src="https://docs.petoi.com/~gitbook/image?url=https%3A%2F%2F1565080149-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F-MQ6a951Q6Jn1Zzt5Ajr-887967055%252Fuploads%252FQGc7naMMVovRINWe5Dmr%252Fimage.png%3Falt%3Dmedia%26token%3D173d8e90-f3b1-4e1c-94de-da12bdd6b79f&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=661a539a&#x26;sv=2" alt="" data-size="original">\
 \
-![](<../.gitbook/assets/image (556).png>)
+![](<../.gitbook/assets/image (654).png>)
 {% endhint %}
 
 ## More Application

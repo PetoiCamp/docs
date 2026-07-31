@@ -6,7 +6,7 @@ Though you can program BiBoard directly or NyBoard with the USB uploader, extern
 
 When the mainboard is powered by USB, the blue LED lights up. When external batteries power the mainboard, the yellow LED lights up.
 
-<figure><img src="../.gitbook/assets/image (404).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (490).png" alt=""><figcaption></figcaption></figure>
 
 ### Parameters
 
