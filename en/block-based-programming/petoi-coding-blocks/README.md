@@ -6,6 +6,10 @@ description: >-
 
 # Petoi Coding Blocks
 
+{% hint style="info" %}
+## We are shifting our block-based programming interface to [Web Coding Blocks](../../web-block-base-programming/petoi-web-coding-blocks/), a dedicated platform for Petoi robots that our team developed and maintains.
+{% endhint %}
+
 ## Prepare Mind+
 
 * Download the latest version from the [Mind+ official website](https://mindplus.cc/en/download.html).
@@ -13,7 +17,7 @@ description: >-
   * For Mac O&#x53;**:** Mind+ version **>= V1.7.3 RC2.0**
 
 {% hint style="warning" %}
-The new version (V2.X) of the Mind+ software incorporates numerous changes to the UI and underlying drivers; therefore, we recommend using a previous version (**V1.X**) first to familiarize yourself with the workflow.\
+Mind+ is a complex IDE designed for many 3rd-party products. The new version (V2.X) incorporates numerous changes to the UI and underlying drivers. We recommend using the previous version (V1.X), which matches our manual. \
 ![](<../../.gitbook/assets/image (835).png>)
 {% endhint %}
 
