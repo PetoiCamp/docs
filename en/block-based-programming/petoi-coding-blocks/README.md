@@ -8,9 +8,14 @@ description: >-
 
 ## Prepare Mind+
 
-* Download the latest version from the [Mind+ official website](https://mindplus.cc/download-en.html)
+* Download the latest version from the [Mind+ official website](https://mindplus.cc/en/download.html).
   * For Windows: Mind+ version **>= V1.7.0**
   * For Mac O&#x53;**:** Mind+ version **>= V1.7.3 RC2.0**
+
+{% hint style="warning" %}
+The new version (V2.X) of the Mind+ software incorporates numerous changes to the UI and underlying drivers; therefore, we recommend using a previous version (**V1.X**) first to familiarize yourself with the workflow.\
+![](<../../.gitbook/assets/image (835).png>)
+{% endhint %}
 
 {% hint style="warning" %}
 If you can not download the software from Mind+'s official website, you can download a stable version from [the Google Drive folder](https://drive.google.com/drive/folders/1V9WSnNiEOKZznP05W_RPxUD0TqAFFK7T). However, we strongly recommend that you download and use the official latest version.
