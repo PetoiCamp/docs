@@ -1,7 +1,7 @@
 # Table of contents
 
 * [Welcome to Petoi Doc Center for Bittle, Bittle X & Nybble](README.md)
-* [Getting Started Guide](getting-started-guide.md)
+* [Getting Started (Bittle, Bittle X, Nybble)](getting-started-guide.md)
 * [🙋‍♂️ FAQ(Frequently Asked Questions)](faq-frequently-asked-questions.md)
 * [Petoi robot joint index](petoi-robot-joint-index/README.md)
   * [Joint Pins on NyBoard](petoi-robot-joint-index/joint-pins-on-nyboard/README.md)

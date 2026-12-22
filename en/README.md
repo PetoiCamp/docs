@@ -4,7 +4,7 @@ description: 📚➡️🤖
 
 # Welcome to Petoi Doc Center for Bittle, Bittle X & Nybble
 
-This is the Petoi robot product documentation hub for **Petoi legacy robot Bittle, Bittle X(but not Bittle X V2), and Nybble**. We constantly iterate on our models and codes to bring bionic robotic pets to the world. Please read the notes regarding versions carefully before configuring your robot.&#x20;
+This is the Petoi robot product documentation hub for **Petoi legacy robot Bittle, Bittle X(but not Bittle X V2), and Nybble**. We constantly iterate on our models and codes to bring bionic robotic pets to the world. Please read the notes regarding versions carefully before configuring your robot.
 
 If you need help, please [contact us](https://www.petoi.com/pages/contact-us) or post on [our forum](https://www.petoi.camp/).
 
@@ -24,7 +24,7 @@ If you are unsure whether you've received the correct Bittle package, please ref
 
 ### Check [FAQs](faq-frequently-asked-questions.md)
 
-#### Please navigate the sidebar to access all other documentation.  On mobile, you can tap on the menu icon on the top left to access the sidebar.
+#### Please navigate the sidebar to access all other documentation. On mobile, you can tap on the menu icon on the top left to access the sidebar.
 
 ## [Latest Hardware Documentation on guide.petoi.com](https://guide.petoi.com/)
 
@@ -34,7 +34,7 @@ If you are unsure whether you've received the correct Bittle package, please ref
 
 ### 🐱 [Nybble Q User Manual](https://guide.petoi.com/product/nybble-q) <a href="#nybble-q-user-manual" id="nybble-q-user-manual"></a>
 
-
+### 🐕 [Quaddle User Manual](https://guide.petoi.com/product/quaddle)
 
 ## Intelligent Q\&A
 
