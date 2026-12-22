@@ -6,7 +6,7 @@ description: 📚➡️🤖
 
 This is the Petoi robot product documentation hub for **Petoi legacy robot Bittle, Bittle X(but not Bittle X V2), and Nybble**. We constantly iterate on our models and codes to bring bionic robotic pets to the world. Please read the notes regarding versions carefully before configuring your robot.
 
-If you need help, please [contact us](https://www.petoi.com/pages/contact-us) or post on [our forum](https://www.petoi.camp/).
+If you need help, please [contact us](https://www.petoi.com/pages/contact-us) or ask the community on [r/Petoi](https://www.reddit.com/r/Petoi/).
 
 ![](<.gitbook/assets/NB copy.JPG>)
 
@@ -41,9 +41,3 @@ If you are unsure whether you've received the correct Bittle package, please ref
 You can use the find (Cmd+K/Ctrl+K) feature on this site to ask any questions with a ChatGPT-like service.
 
 <figure><img src=".gitbook/assets/image (517).png" alt=""><figcaption></figcaption></figure>
-
-{% hint style="info" %}
-Note that this privacy notice refuses to disappear!
-
-<img src=".gitbook/assets/image (138).png" alt="" data-size="original">
-{% endhint %}
