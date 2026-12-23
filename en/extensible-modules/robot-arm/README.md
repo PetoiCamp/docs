@@ -1,5 +1,9 @@
 # Robot Arm
 
+{% hint style="info" %}
+This page covers the older robots (Bittle, Bittle X, Nybble). For a current robot, see its manual on guide.petoi.com: [Bittle X V2](https://guide.petoi.com/product/bittle-x-v2) · [Bittle X V2+Arm](https://guide.petoi.com/product/bittle-x-v2+arm) · [Nybble Q](https://guide.petoi.com/product/nybble-q) · [Quaddle](https://guide.petoi.com/product/quaddle)
+{% endhint %}
+
 Bittle can be equipped with a robotic arm, which we will call it Bittle X+Arm. This robotic arm gripper has more functions than Bittle and can perform more complex skills, such as grabbing objects for display or moving them to different places.
 
 {% hint style="danger" %}
@@ -98,7 +102,7 @@ The meaning of the voice commands:
 
 "**Pick up**": To pick up the object.
 
-&#x20;"**Put it down**": To put the object down.
+"**Put it down**": To put the object down.
 
 "**Hunt**": To grab the object quickly.
 
@@ -108,7 +112,7 @@ The meaning of the voice commands:
 
 "**Throw away**": To throw the object aside.
 
-&#x20;"**Shoot**":  To throw the object forward.
+"**Shoot**": To throw the object forward.
 
 ### Mobile app
 
@@ -150,15 +154,15 @@ After connecting the motherboard to the computer via a USB data cable or [Blueto
 
 ### Skill and directional combinations
 
-| Skill Name | Front | Left   | Right | Down           |
-| ---------- | ----- | ------ | ----- | -------------- |
-| pick       | pickF |  pickL | pickR | pickD          |
-| drop       | dropF | dropL  | dropR | dropD          |
-| put        | putF  | putL   | putR  | putD           |
-| toss       | tossF | tossL  | tossR | tossD = launch |
-| hunt       |       |        |       |                |
-| showOff    |       |        |       |                |
-| clap       |       |        |       |                |
+| Skill Name | Front | Left  | Right | Down           |
+| ---------- | ----- | ----- | ----- | -------------- |
+| pick       | pickF | pickL | pickR | pickD          |
+| drop       | dropF | dropL | dropR | dropD          |
+| put        | putF  | putL  | putR  | putD           |
+| toss       | tossF | tossL | tossR | tossD = launch |
+| hunt       |       |       |       |                |
+| showOff    |       |       |       |                |
+| clap       |       |       |       |                |
 
 {% hint style="info" %}
 **Note**:\
@@ -170,7 +174,7 @@ When using serial port commands that do not end with a directional character ("F
 
 ### Create new skill
 
-You can use the [Skill Composer](https://docs.petoi.com/desktop-app/skill-composer) in the Petoi Desktop App to create new skills for the robot arm and [export](https://docs.petoi.com/desktop-app/skill-composer#export-the-skill) them to the mobile app, the [Mind+ program](https://docs.petoi.com/block-based-programming/petoi-coding-blocks#perform-the-skill-in-the-file),  or the [source code](https://docs.petoi.com/applications/skill-creation).
+You can use the [Skill Composer](https://docs.petoi.com/desktop-app/skill-composer) in the Petoi Desktop App to create new skills for the robot arm and [export](https://docs.petoi.com/desktop-app/skill-composer#export-the-skill) them to the mobile app, the [Mind+ program](https://docs.petoi.com/block-based-programming/petoi-coding-blocks#perform-the-skill-in-the-file), or the [source code](https://docs.petoi.com/applications/skill-creation).
 
 <figure><img src="../../.gitbook/assets/image (616).png" alt=""><figcaption></figcaption></figure>
 
@@ -181,4 +185,3 @@ This robot arm can be used in combination with other sensors. The installation m
 <figure><img src="../../.gitbook/assets/image (617).png" alt=""><figcaption></figcaption></figure>
 
 The source code also needs to be modified. The sample demo code is being written, so stay tuned.
-
